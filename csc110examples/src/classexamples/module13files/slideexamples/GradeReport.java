@@ -10,11 +10,14 @@ import java.util.Scanner;
 
 public class GradeReport {
     public static void main(String[] args) {
-        try (Scanner inFile =
-                 new Scanner(new FileReader("StudentGrades.txt"));
-             PrintWriter outFile =
-                 new PrintWriter("GradeReport.txt")) {
-
+    	
+    	final String DIR = "src/classexamples/module13files/slideexamples/";
+        final String IN_FILE  = DIR + "StudentGrades.txt";
+        final String OUT_FILE = DIR + "GradeReport.txt";
+        
+        try (Scanner inFile = new Scanner(new FileReader(IN_FILE));
+                PrintWriter outFile = new PrintWriter(OUT_FILE)) {
+        	
             outFile.println("Student Grade Report");
             outFile.println();
 
